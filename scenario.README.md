@@ -10,9 +10,9 @@ mkdir -p {logs, scripts, backups}
 --- 3
 to locate the file:
 
-- (i)  run df -h to see disk usage 
-- (ii) run df -h | awk '$2 > 2G' - for files above 2GB 
-- (iii)run df -h | sort -k2 -n -r -h
+- run df -h to see disk usage 
+- run df -h | awk '$2 > 2G' - for files above 2GB 
+- run df -h | sort -k2 -n -r -h
 this command sorts the output of df -h according to column 2(disk usage) in reverse order(-r) highest to lowest
 
 copying the file to backup directory
@@ -55,9 +55,11 @@ use sudo {sudo chmod +x deploy.sh}
 --- 8
 allow only owner to read write and excecute a file use:
 {chmod 700 file-name}
+
 --- 9
 change file ownership to from another user to ubuntu use:
 {chown ubuntu file-name}
+
 --- 10
 it is dangerous to give everyone write access to sensitive files because unauthorized changes can be made affecting integrity of the sensitive file
 
@@ -74,6 +76,7 @@ to stop a background process;
 
 --- 13
 checking running processes show what is consuming valuable resources like memory causing the server to choke
+
 --- 14
 use command {jobs} to see running background processes
 
@@ -85,10 +88,12 @@ to check for connectivity to the internet we use the ping command
 --- 16
 to know the server's ip address we run the command {ifconfig}
 {ifconfig -a} -this displays network info like ip addresses both v4 and v6, the physical address and all network interfaces.
+
 --- 17
 to check for listening ports we use command {ss} or {netstat}
 to check for port 80 specifically we can pipe ss with grep
 {ss | grep "80"}
+
 --- 18
 to troubleshoot DNS we use nslookup
 
@@ -96,6 +101,7 @@ to troubleshoot DNS we use nslookup
 --- 19
 to remotely manage a linux server from windows we would SSH into the server using:
 {SSH} -{ssh server@ip address} or use ssh keys {ssh -i key.pem server@ip address}
+
 --- 20
 to transfer backup file to a remote server we use command scp
 {scp backup.tar.gz server@ip address:/path/to/destination/}

@@ -1,0 +1,11 @@
+ID Name Department Salary Server Status
+101 John IT 85000 web01 ACTIVE
+102 Mary HR 65000 hr01 ACTIVE
+103 Peter Finance 92000 db01 INACTIVE
+104 Susan IT 88000 web02 ACTIVE
+105 David Sales 72000 sales01 ACTIVE
+106 Grace Finance 99000 db02 INACTIVE
+107 James IT 76000 web03 ACTIVE
+108 Linda HR 68000 hr02 ACTIVE
+109 Michael Sales 71000 sales02 INACTIVE
+110 Sarah IT 94000 web04 ACTIVE
